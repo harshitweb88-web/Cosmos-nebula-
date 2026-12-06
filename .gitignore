@@ -1,2 +1,30 @@
-*.agdai
-**/MAlonzo/**
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data
+*.db
+*.sqlite*
+*.log
+
+# Backups and temporary files
+*.backup*
+*.before*
+*.pre-*
+*.pre_*
+*.footer-fix*
+*.bak
+patch_*.py
+PY
+cosmos_test.xlsx
+sample.csv
